@@ -1,5 +1,7 @@
 # Monty Hall Simulation: Pseudorandom vs Cryptographically Secure Random
 
+![monty](https://github.com/user-attachments/assets/e7215ef1-246a-4518-be5a-2c7d84311232)
+
 ## Overview
 
 This repo compares the python `random` library (pseudorandom) against the `secrets` library (cryptographically secure) in a Monte Carlo simulation of the Monty Hall problem.
